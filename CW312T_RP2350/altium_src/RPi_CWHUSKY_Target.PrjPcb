@@ -152,24 +152,96 @@ GenerateClassCluster=0
 DocumentUniqueId=
 
 [GeneratedDocument1]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\BOM\Bill of Materials-RPi_CWHUSKY_Target.xlsx
+DItemRevisionGUID=
+
+[GeneratedDocument2]
 DocumentPath=Project Outputs for RPi_CWHUSKY_Target\Design Rule Check - RPi_CWHUSKY_Target.html
 DItemRevisionGUID=
 
+[GeneratedDocument3]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\Pick Place\Pick Place for RPi_CWHUSKY_Target.csv
+DItemRevisionGUID=
+
+[GeneratedDocument4]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\NC Drill\RPi_CWHUSKY_Target-RoundHoles.TXT
+DItemRevisionGUID=
+
+[GeneratedDocument5]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\NC Drill\RPi_CWHUSKY_Target-SlotHoles.TXT
+DItemRevisionGUID=
+
+[GeneratedDocument6]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\NC Drill\RPi_CWHUSKY_Target.DRR
+DItemRevisionGUID=
+
+[GeneratedDocument7]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\Gerber\RPi_CWHUSKY_Target.EXTREP
+DItemRevisionGUID=
+
+[GeneratedDocument8]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\Gerber\RPi_CWHUSKY_Target.G1
+DItemRevisionGUID=
+
+[GeneratedDocument9]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\Gerber\RPi_CWHUSKY_Target.G2
+DItemRevisionGUID=
+
+[GeneratedDocument10]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\Gerber\RPi_CWHUSKY_Target.GBL
+DItemRevisionGUID=
+
+[GeneratedDocument11]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\Gerber\RPi_CWHUSKY_Target.GBO
+DItemRevisionGUID=
+
+[GeneratedDocument12]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\Gerber\RPi_CWHUSKY_Target.GBP
+DItemRevisionGUID=
+
+[GeneratedDocument13]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\Gerber\RPi_CWHUSKY_Target.GBS
+DItemRevisionGUID=
+
+[GeneratedDocument14]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\Gerber\RPi_CWHUSKY_Target.GM
+DItemRevisionGUID=
+
+[GeneratedDocument15]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\Gerber\RPi_CWHUSKY_Target.GTL
+DItemRevisionGUID=
+
+[GeneratedDocument16]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\Gerber\RPi_CWHUSKY_Target.GTO
+DItemRevisionGUID=
+
+[GeneratedDocument17]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\Gerber\RPi_CWHUSKY_Target.GTP
+DItemRevisionGUID=
+
+[GeneratedDocument18]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\Gerber\RPi_CWHUSKY_Target.GTS
+DItemRevisionGUID=
+
+[GeneratedDocument19]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\NC Drill\RPi_CWHUSKY_Target.LDP
+DItemRevisionGUID=
+
+[GeneratedDocument20]
+DocumentPath=Project Outputs for RPi_CWHUSKY_Target\Gerber\RPi_CWHUSKY_Target.REP
+DItemRevisionGUID=
+
 [Parameter1]
-Name=
-Value=
+Name=PrjRev
+Value=03
 
 [Parameter2]
-Name=PrjRev
-Value=02
-
-[Parameter3]
 Name=PrjName
 Value=RP-Husky
 
-[Parameter4]
+[Parameter3]
 Name=PrjLicense
-Value=NDA
+Value=CC-SA
 
 [Configuration1]
 Name=Sources
@@ -408,6 +480,11 @@ OutputName3=Test Point Report
 OutputDocumentPath3=
 OutputVariantName3=[No Variations]
 OutputDefault3=0
+OutputType4=Wire Bonding Table
+OutputName4=Wire Bonding Table Report
+OutputDocumentPath4=
+OutputVariantName4=[No Variations]
+OutputDefault4=0
 
 [OutputGroup5]
 Name=Fabrication Outputs
@@ -1088,6 +1165,7 @@ Type150=2
 Type151=2
 Type152=1
 Type153=1
+Type154=0
 
 [ERC Connection Matrix]
 L1=NNNNNNNNNNNWNNNWW

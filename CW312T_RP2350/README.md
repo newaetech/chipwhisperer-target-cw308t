@@ -103,7 +103,7 @@ Try increasing the `time.sleep()` delays
 
 ## Schematic
 
-The schematic is available [here](https://github.com/newaetech/chipwhisperer-target-cw308t/blob/main/CW312T_RP2350/RP2350_CW312_REV02.PDF).
+The schematic is available [here](https://github.com/newaetech/chipwhisperer-target-cw308t/blob/main/CW312T_RP2350/CW312T_RP2350_REV03.pdf).
 
 ---
 
